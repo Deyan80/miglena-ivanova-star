@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="bg" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Миглена Иванова — Живея, мечтая, обичам</title>
+<meta name="description" content="Миглена Иванова — стил, море и вдъхновение от Кипър.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Миглена Иванова — Живея, мечтая, обичам">
+<meta property="og:description" content="Морето, стилът и радостта от живота — през погледа на Миглена Иванова.">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F3ECE0;--paper2:#E7DCCB;--ink:#1C1914;--soft:#5C564C;--sea:#2A5A66;--champ:#B4925A;--line:rgba(28,25,20,.16);--card:#FFFAF3;--overlay:rgba(12,22,26,.9);--disp:'Cormorant Garamond',Georgia,serif;--body:'Outfit',system-ui,sans-serif}
+[data-theme=dark]{--paper:#0B1C24;--paper2:#122833;--ink:#F3EEE2;--soft:#B7C4C5;--sea:#7FC3D6;--champ:#D4B36A;--line:rgba(243,238,226,.14);--card:#102A38;--overlay:rgba(6,14,18,.92)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.65;transition:background .45s,color .45s}
+h1,h2,h3{font-family:var(--disp);font-weight:500;letter-spacing:-.02em;line-height:1.12;margin:0 0 .4em}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.eyebrow{font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;color:var(--sea);font-weight:500;display:block;margin-bottom:.8em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 6vw}
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:linear-gradient(180deg,rgba(10,16,18,.62),transparent)}
+.nav.solid{background:color-mix(in oklab,var(--paper) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--disp);font-style:italic;font-size:1.35rem;color:#F7F1E6}
+.nav.solid .brand,.nav.solid a,.nav.solid button{color:var(--ink)}
+.nav-links{display:flex;gap:22px}
+.nav-links a{color:#F7F1E6;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase}
+.ctrls{display:flex;gap:8px}
+.ctrl{min-width:44px;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#F7F1E6;padding:0 12px}
+.hero{min-height:100svh;display:flex;align-items:flex-end;position:relative;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;animation:kb 22s ease forwards}
+@keyframes kb{to{transform:scale(1.1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,18,.5) 0%,transparent 22%),linear-gradient(0deg,rgba(10,20,24,.88),rgba(10,20,24,.2) 55%,transparent)}
+.hero-c{position:relative;z-index:2;color:#F7F1E6;padding:0 6vw 10vh;max-width:820px}
+.hero h1{font-size:clamp(3rem,8vw,6rem);line-height:.92}
+.hero em{font-style:italic;color:var(--champ)}
+.hero p{font-family:var(--disp);font-style:italic;font-size:clamp(1.1rem,2vw,1.55rem);max-width:28ch}
+.tag{letter-spacing:.28em;text-transform:uppercase;color:var(--champ);font-size:.74rem;font-family:var(--body);font-style:normal}
+section{padding:clamp(64px,10vh,120px) 0}
+.alt{background:var(--paper2)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,80px);align-items:center}
+.frame{background:var(--card);border-radius:4px;overflow:hidden;box-shadow:0 24px 60px rgba(20,28,28,.12)}
+.frame img{width:100%;display:block;cursor:zoom-in;transition:transform .7s}
+.frame:hover img{transform:scale(1.03)}
+.cap{padding:.85em 1em;border-top:1px solid var(--line);font-family:var(--disp);font-style:italic;color:var(--soft)}
+.sign{display:flex;align-items:center;gap:12px;margin-top:1.6em;color:var(--champ);font-family:var(--disp);font-style:italic}
+.sign:before{content:"";width:44px;height:1px;background:var(--champ)}
+.skills{display:grid}
+.skill{display:grid;grid-template-columns:88px 1fr 1.3fr;gap:16px;padding:28px 0;border-top:1px solid var(--line)}
+.skill:last-child{border-bottom:1px solid var(--line)}
+.num{font-family:var(--disp);font-style:italic;font-size:1.5rem;color:var(--champ)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 36px}
+.chip{border:1px solid var(--line);background:transparent;color:var(--soft);border-radius:999px;padding:10px 16px;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
+.chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{position:relative;overflow:hidden;border-radius:4px;min-height:380px;cursor:zoom-in}
+.card.wide{grid-column:span 2;min-height:420px}
+.card img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.card .meta{position:absolute;inset:auto 0 0;padding:22px;color:#F7F1E6;background:linear-gradient(transparent,rgba(10,18,20,.78));z-index:1}
+.card .veil{position:absolute;inset:0;background:rgba(10,18,20,.55);color:#F7F1E6;display:flex;align-items:flex-end;padding:22px;opacity:0;transform:translateY(10px);transition:.28s;font-family:var(--disp);font-style:italic;font-size:1.15rem}
+.card:hover .veil{opacity:1;transform:none}
+.k{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--champ);font-family:var(--body);font-style:normal}
+.quote{position:relative;text-align:center;color:#F4EFE3;padding:clamp(80px,12vh,140px) 6vw;overflow:hidden}
+.quote img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.quote:after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(44,90,100,.62),rgba(10,22,28,.88))}
+.quote q{position:relative;z-index:1;font-family:var(--disp);font-style:italic;font-size:clamp(1.6rem,3.6vw,2.6rem);max-width:18ch;display:block;margin:0 auto;line-height:1.3}
+.cite{position:relative;z-index:1;display:block;margin-top:1.2em;letter-spacing:.26em;text-transform:uppercase;font-size:.72rem;color:var(--champ)}
+.masonry{columns:3;gap:20px}
+.masonry figure{break-inside:avoid;margin:0 0 20px}
+.essays{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.essay{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px}
+.socials{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:640px;margin:28px auto 0}
+.social{display:flex;gap:14px;align-items:center;padding:16px 20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.icon{width:40px;height:40px;border-radius:50%;background:var(--sea);color:#fff;display:grid;place-items:center;font-weight:600}
+form{max-width:640px;margin:48px auto 0;text-align:left}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{display:block;margin-top:18px}
+input,select,textarea{width:100%;border:0;border-bottom:1px solid color-mix(in oklab,var(--ink) 28%,transparent);background:transparent;color:var(--ink);padding:12px 4px;font:inherit;min-height:48px}
+textarea{min-height:120px;resize:vertical}
+.btn{margin-top:24px;border:0;border-radius:999px;background:var(--ink);color:var(--paper);padding:14px 22px;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+footer{padding:80px 6vw 50px;text-align:center;background:var(--paper2)}
+.fnav{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin-top:28px;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+.note{margin-top:40px;font-size:.72rem;letter-spacing:.1em;color:var(--soft);opacity:.7}
+.lb{position:fixed;inset:0;background:var(--overlay);z-index:80;display:flex;align-items:center;justify-content:center;padding:4vh 4vw}
+.lb[hidden]{display:none!important}
+.lb img{max-width:92vw;max-height:82vh}
+.lbx{position:fixed;top:20px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff}
+@media(max-width:860px){.split,.grid,.essays,.socials,.row,.skill{grid-template-columns:1fr}.card.wide{grid-column:auto}.masonry{columns:1}.nav-links{display:none}.hero h1{font-size:2.8rem}}
+@media(prefers-reduced-motion:reduce){.hero img{animation:none}}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#top">Mi</a>
+  <nav class="nav-links">
+    <a href="#profile" data-bg="Профил" data-en="Profile">Профил</a>
+    <a href="#rhythm" data-bg="Ритъм" data-en="Rhythm">Ритъм</a>
+    <a href="#lookbook" data-bg="Lookbook" data-en="Lookbook">Lookbook</a>
+    <a href="#gallery" data-bg="Галерия" data-en="Gallery">Галерия</a>
+    <a href="#contact" data-bg="Контакт" data-en="Contact">Контакт</a>
+  </nav>
+  <div class="ctrls">
+    <button class="ctrl" id="themeBtn" type="button">☾</button>
+    <button class="ctrl" id="langBtn" type="button">EN</button>
+  </div>
+</header>
+
+<header class="hero" id="top">
+  <img src="miglena-01.jpg" alt="Миглена Иванова">
+  <div class="hero-c">
+    <div class="tag" data-bg="Кипър · Стил · Морски бриз" data-en="Cyprus · Style · Sea Breeze">Кипър · Стил · Морски бриз</div>
+    <h1><span data-bg="Миглена " data-en="Miglena ">Миглена </span><em data-bg="Иванова" data-en="Ivanova">Иванова</em></h1>
+    <p data-bg="„Живея, мечтая, обичам и се наслаждавам на живота.“" data-en="“I live, I dream, I love, and I enjoy life.”">„Живея, мечтая, обичам и се наслаждавам на живота.“</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap split" id="profile">
+    <div>
+      <span class="eyebrow" data-bg="За нея" data-en="About her">За нея</span>
+      <h2 data-bg="Морето, тишината и изкуството да живееш" data-en="The sea, the stillness, and the art of living">Морето, тишината и изкуството да живееш</h2>
+      <p style="color:var(--soft)" data-bg="Миглена Иванова живее близо до морето в Кипър — там, където утрото започва с гледка към водата, а денят се движи по свой собствен, спокоен ритъм. Завършила е висше образование, но истинската ѝ диплома е житейската лекота, с която подхожда към всеки нов ден." data-en="Miglena Ivanova lives near the sea in Cyprus — where mornings begin with a view of the water, and the day moves at its own, unhurried rhythm.">Миглена Иванова живее близо до морето в Кипър — там, където утрото започва с гледка към водата, а денят се движи по свой собствен, спокоен ритъм. Завършила е висше образование, но истинската ѝ диплома е житейската лекота, с която подхожда към всеки нов ден.</p>
+      <p style="color:var(--soft)" data-bg="Тя се грижи първо за собственото си равновесие. Пилатес и реформер, дълги разходки по брега, стил като жест към приятелки — не като индустрия." data-en="She looks after her own balance first. Pilates and reformer, long walks along the shore, style as a gesture to friends — not as an industry.">Тя се грижи първо за собственото си равновесие. Пилатес и реформер, дълги разходки по брега, стил като жест към приятелки — не като индустрия.</p>
+      <p class="sign" data-bg="Живот, подреден около онова, което наистина има значение." data-en="A life arranged around what truly matters.">Живот, подреден около онова, което наистина има значение.</p>
+    </div>
+    <figure class="frame"><img src="miglena-02.jpg" alt="" data-full><figcaption class="cap" data-bg="Естествена красота, забелязана навсякъде." data-en="Natural beauty, noticed everywhere.">Естествена красота, забелязана навсякъде.</figcaption></figure>
+  </div>
+</section>
+
+<section class="alt" id="rhythm">
+  <div class="wrap">
+    <span class="eyebrow" data-bg="Ритъм" data-en="Rhythm">Ритъм</span>
+    <h2 data-bg="Дисциплини, не умения за автобиография" data-en="Disciplines, not résumé skills">Дисциплини, не умения за автобиография</h2>
+    <div class="skills">
+      <div class="skill"><div class="num">01</div><h3 data-bg="Реформер и пилатес" data-en="Reformer & pilates">Реформер и пилатес</h3><p style="color:var(--soft)" data-bg="Ежедневна практика. Тялото като инструмент за тишина." data-en="A daily practice. The body as an instrument for stillness.">Ежедневна практика. Тялото като инструмент за тишина.</p></div>
+      <div class="skill"><div class="num">02</div><h3 data-bg="Присъствие пред камерата" data-en="Presence before the camera">Присъствие пред камерата</h3><p style="color:var(--soft)" data-bg="Години на подиума — линия, светлина, лекота." data-en="Years on the runway — line, light, ease.">Години на подиума — линия, светлина, лекота.</p></div>
+      <div class="skill"><div class="num">03</div><h3 data-bg="Стил като жест" data-en="Style as a gesture">Стил като жест</h3><p style="color:var(--soft)" data-bg="Бутици и приятелки. Модата като писмо, не като индустрия." data-en="Boutiques and friends. Fashion as a letter, not an industry.">Бутици и приятелки. Модата като писмо, не като индустрия.</p></div>
+      <div class="skill"><div class="num">04</div><h3 data-bg="Пътуване без бягство" data-en="Travel without escape">Пътуване без бягство</h3><p style="color:var(--soft)" data-bg="Нови места, без да се губи усещането за дом." data-en="New places, without losing the feeling of home.">Нови места, без да се губи усещането за дом.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="lookbook">
+  <div class="wrap">
+    <span class="eyebrow">Lookbook</span>
+    <h2 data-bg="Глави, не проекти" data-en="Chapters, not projects">Глави, не проекти</h2>
+    <div class="chips" id="chips">
+      <button class="chip on" data-f="all" data-bg="Всички" data-en="All">Всички</button>
+      <button class="chip" data-f="sea" data-bg="Море" data-en="Sea">Море</button>
+      <button class="chip" data-f="style" data-bg="Стил" data-en="Style">Стил</button>
+      <button class="chip" data-f="movement" data-bg="Движение" data-en="Movement">Движение</button>
+      <button class="chip" data-f="travel" data-bg="Път" data-en="Travel">Път</button>
+    </div>
+    <div class="grid" id="projects"></div>
+  </div>
+</section>
+
+<div class="quote">
+  <img src="miglena-11.jpg" alt="">
+  <q data-bg="Не бързам за никъде — просто съм тук, с морето и с хубавите неща." data-en="I'm not rushing anywhere — I'm simply here, with the sea and the beautiful things.">Не бързам за никъде — просто съм тук, с морето и с хубавите неща.</q>
+  <cite class="cite">Миглена Иванова</cite>
+</div>
+
+<section id="gallery">
+  <div class="wrap">
+    <span class="eyebrow" data-bg="Галерия" data-en="Gallery">Галерия</span>
+    <h2 data-bg="Всеки миг — нова глава" data-en="Every moment — a new chapter">Всеки миг — нова глава</h2>
+    <div class="masonry" id="gal"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap essays">
+    <article class="essay">
+      <span class="eyebrow" data-bg="Есе · 04 мин" data-en="Essay · 04 min">Есе · 04 мин</span>
+      <h3 data-bg="Морето като метроном" data-en="The sea as metronome">Морето като метроном</h3>
+      <p style="color:var(--soft)" data-bg="Има хора, които сверяват часовника си по влакове. Миглена — по прилива. Бавното тук не е мързел. Бавното е лукс." data-en="Some people set their watches by trains. Miglena sets hers by the tide. Slowness here is not laziness. Slowness is a luxury.">Има хора, които сверяват часовника си по влакове. Миглена — по прилива. Бавното тук не е мързел. Бавното е лукс.</p>
+    </article>
+    <article class="essay">
+      <span class="eyebrow" data-bg="Есе · 03 мин" data-en="Essay · 03 min">Есе · 03 мин</span>
+      <h3 data-bg="Дрехата като писмо" data-en="A garment as a letter">Дрехата като писмо</h3>
+      <p style="color:var(--soft)" data-bg="Когато същата рокля се облича за приятелка, тъканта престава да бъде стока. Става изречение." data-en="When the same dress is worn for a friend, the cloth stops being merchandise. It becomes a sentence.">Когато същата рокля се облича за приятелка, тъканта престава да бъде стока. Става изречение.</p>
+    </article>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap" style="text-align:center">
+    <span class="eyebrow" data-bg="Контакт" data-en="Contact">Контакт</span>
+    <h2 data-bg="Последвай нейния свят" data-en="Follow her world">Последвай нейния свят</h2>
+    <div class="socials">
+      <a class="social" href="https://www.facebook.com/miglena.ivanova.712" target="_blank" rel="noopener"><span class="icon">f</span><span><strong>Facebook</strong><br><small data-bg="Профил на Миглена" data-en="Miglena's profile">Профил на Миглена</small></span></a>
+      <a class="social" href="https://www.instagram.com/miglena534/" target="_blank" rel="noopener"><span class="icon">IG</span><span><strong>Instagram</strong><br><small data-bg="Кадри и дни" data-en="Frames and days">Кадри и дни</small></span></a>
+    </div>
+    <form id="letter">
+      <div class="row">
+        <label><span class="eyebrow" data-bg="Име" data-en="Name">Име</span><input name="name" required></label>
+        <label><span class="eyebrow" data-bg="Имейл" data-en="Email">Имейл</span><input name="email" type="email" required></label>
+      </div>
+      <label><span class="eyebrow" data-bg="Писмо" data-en="Letter">Писмо</span><textarea name="body" required minlength="8"></textarea></label>
+      <button class="btn" type="submit" data-bg="Изпрати писмото" data-en="Send the letter">Изпрати писмото</button>
+      <p id="formOk" hidden style="color:var(--sea);margin-top:16px" data-bg="Получено. Благодарим." data-en="Received. Thank you.">Получено. Благодарим.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <span class="eyebrow" data-bg="Живея, мечтая, обичам" data-en="Live, dream, love">Живея, мечтая, обичам</span>
+  <h2 data-bg="Живея, мечтая, обичам и се наслаждавам на живота." data-en="I live, I dream, I love, and I enjoy life.">Живея, мечтая, обичам и се наслаждавам на живота.</h2>
+  <nav class="fnav">
+    <a href="#profile">Профил</a><a href="#lookbook">Lookbook</a><a href="#gallery">Галерия</a><a href="#contact">Контакт</a>
+  </nav>
+  <p class="note">© 2026 Миглена Иванова</p>
+</footer>
+
+<div class="lb" id="lb" hidden>
+  <button class="lbx" id="lbx" type="button">✕</button>
+  <img id="lbi" alt="">
+</div>
+
+<script>
+const PROJECTS=[
+  {src:'miglena-01.jpg',cat:'sea',n:'01',bg:'Морски ритуали',en:'Sea Rituals',xbg:'Утрото започва с терасата и водата.',xen:'Morning begins with the terrace and the water.'},
+  {src:'miglena-02.jpg',cat:'movement',n:'02',bg:'Часове на реформера',en:'The Reformer Hours',xbg:'Дисциплина без насилие.',xen:'Discipline without violence.'},
+  {src:'miglena-03.jpg',cat:'style',n:'03',bg:'Приятелки от ателието',en:'Atelier Friends',xbg:'Дрехите вече не са професия, а жест.',xen:'Clothes are no longer a profession, but a gesture.'},
+  {src:'miglena-04.jpg',cat:'sea',n:'04',bg:'Водата помни',en:'Water Remembers',xbg:'Близък план на средиземноморската светлина.',xen:'A close study of Mediterranean light.'},
+  {src:'miglena-05.jpg',cat:'travel',n:'05',bg:'Улици със светлина',en:'Streets of Light',xbg:'Островът като интериор.',xen:'The island as an interior.'},
+  {src:'miglena-07.jpg',cat:'travel',n:'07',bg:'Неприбързан бряг',en:'Unhurried Shore',xbg:'Пътят край водата по здрач.',xen:'The path along the water at dusk.'}
+];
+const GALLERY=[1,2,3,4,5,6,7,8,9,10,11].map(i=>({src:`miglena-${String(i).padStart(2,'0')}.jpg`}));
+const root=document.documentElement;
+const langBtn=document.getElementById('langBtn');
+const themeBtn=document.getElementById('themeBtn');
+let lang=localStorage.getItem('mi-lang')||'bg';
+let theme=localStorage.getItem('mi-theme')||'light';
+function apply(){
+  root.lang=lang; root.setAttribute('data-theme',theme);
+  langBtn.textContent=lang==='bg'?'EN':'БГ';
+  themeBtn.textContent=theme==='dark'?'☀':'☾';
+  document.querySelectorAll('[data-bg]').forEach(el=>{el.textContent=el.getAttribute(lang==='bg'?'data-bg':'data-en')});
+  document.title=lang==='bg'?'Миглена Иванова — Живея, мечтая, обичам':'Miglena Ivanova — Live, Dream, Love';
+  render(document.querySelector('.chip.on')?.dataset.f||'all');
+}
+langBtn.onclick=()=>{lang=lang==='bg'?'en':'bg';localStorage.setItem('mi-lang',lang);apply()};
+themeBtn.onclick=()=>{theme=theme==='dark'?'light':'dark';localStorage.setItem('mi-theme',theme);apply()};
+const box=document.getElementById('projects');
+function render(f){
+  const list=PROJECTS.filter(p=>f==='all'||p.cat===f);
+  box.innerHTML=list.map((p,i)=>`<article class="card ${i===0?'wide':''}" data-src="${p.src}">
+    <img src="${p.src}" alt="${lang==='bg'?p.bg:p.en}">
+    <div class="meta"><div class="k">${p.n}</div><h3>${lang==='bg'?p.bg:p.en}</h3></div>
+    <div class="veil">${lang==='bg'?p.xbg:p.xen}</div>
+  </article>`).join('');
+  box.querySelectorAll('.card').forEach(c=>c.onclick=()=>openLb(c.dataset.src));
+}
+document.getElementById('chips').onclick=e=>{
+  const b=e.target.closest('.chip'); if(!b) return;
+  document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));
+  render(b.dataset.f);
+};
+document.getElementById('gal').innerHTML=GALLERY.map(g=>`<figure class="frame"><img src="${g.src}" alt="" data-full></figure>`).join('');
+const lb=document.getElementById('lb'), lbi=document.getElementById('lbi');
+function openLb(src){lbi.src=src;lb.hidden=false;document.body.style.overflow='hidden'}
+function closeLb(){lb.hidden=true;lbi.src='';document.body.style.overflow=''}
+document.getElementById('lbx').onclick=closeLb;
+lb.onclick=e=>{if(e.target===lb)closeLb()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
+document.addEventListener('click',e=>{if(e.target.matches('img[data-full]'))openLb(e.target.src)});
+document.getElementById('letter').onsubmit=e=>{
+  e.preventDefault();
+  const fd=new FormData(e.target);
+  const letters=JSON.parse(localStorage.getItem('mi-letters')||'[]');
+  letters.push({name:fd.get('name'),email:fd.get('email'),body:fd.get('body'),at:Date.now()});
+  localStorage.setItem('mi-letters',JSON.stringify(letters));
+  document.getElementById('formOk').hidden=false; e.target.reset();
+};
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>48),{passive:true});
+apply();
+</script>
+</body>
+</html>
